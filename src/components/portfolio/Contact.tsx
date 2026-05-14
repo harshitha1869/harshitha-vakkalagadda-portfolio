@@ -21,11 +21,11 @@ export function Contact() {
           transition={{ duration: 0.6 }}
           className="md:col-span-2 glass-strong rounded-2xl p-7 flex flex-col gap-4"
         >
-          <ContactRow icon={Mail} label="Email" value="harshitha@example.com" href="mailto:harshitha@example.com" />
-          <ContactRow icon={Github} label="GitHub" value="github.com/harshitha" href="https://github.com/" />
-          <ContactRow icon={Linkedin} label="LinkedIn" value="linkedin.com/in/harshitha" href="https://linkedin.com/" />
+          <ContactRow icon={Mail} label="Email" value="har280606@gmail.com" href="mailto:har280606@gmail.com" />
+          <ContactRow icon={Github} label="GitHub" value="github.com/harshitha" href="https://github.com/harshitha1869" />
+          <ContactRow icon={Linkedin} label="LinkedIn" value="linkedin.com/in/harshitha" href="https://www.linkedin.com/in/vakkalagadda-harshitha-4b0330297" />
           <a
-            href="/resume.pdf"
+            href="/resume%20(2).pdf"
             download
             className="mt-2 inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-primary px-4 py-3 text-sm font-medium text-primary-foreground glow hover:glow-strong transition-all"
           >
@@ -33,41 +33,8 @@ export function Contact() {
           </a>
         </motion.div>
 
-        <motion.form
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.1 }}
-          onSubmit={(e) => {
-            e.preventDefault();
-            setSent(true);
-            setTimeout(() => setSent(false), 3000);
-          }}
-          className="md:col-span-3 glass rounded-2xl p-7 grid gap-4"
-        >
-          <div className="grid sm:grid-cols-2 gap-4">
-            <Field label="Name" name="name" placeholder="Your name" />
-            <Field label="Email" name="email" type="email" placeholder="you@example.com" />
-          </div>
-          <Field label="Subject" name="subject" placeholder="What's this about?" />
-          <div>
-            <label className="font-mono text-xs uppercase tracking-widest text-muted-foreground">
-              Message
-            </label>
-            <textarea
-              required
-              rows={5}
-              placeholder="Tell me about your project or role…"
-              className="mt-2 w-full rounded-xl bg-white/[0.04] border border-white/10 px-4 py-3 text-sm outline-none focus:border-primary/60 focus:ring-2 focus:ring-primary/20 transition-all resize-none"
-            />
-          </div>
-          <button
-            type="submit"
-            className="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-primary px-5 py-3 text-sm font-medium text-primary-foreground glow hover:glow-strong transition-all"
-          >
-            {sent ? "Message sent ✨" : (<><Send className="h-4 w-4" /> Send message</>)}
-          </button>
-        </motion.form>
+        
+        
       </div>
     </Section>
   );

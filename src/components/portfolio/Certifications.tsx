@@ -7,6 +7,10 @@ const items = [
   { icon: Sparkles, title: "GenAI Powered Data Analytics", org: "TATA Forage" },
   { icon: GitBranch, title: "Open Source Contributor", org: "Community Collaborator" },
   { icon: Users, title: "CodessCafe Mentee", org: "Selected among 1000+ applicants" },
+  { icon: Award, title: "Python Essentials 1", org: "Cisco Networking Academy" },
+{ icon: Award, title: "Introduction to Data Science", org: "Cisco Networking Academy" },
+{ icon: Award, title: "Introduction to Modern AI", org: "Cisco Networking Academy" },
+
 ];
 
 export function Certifications() {

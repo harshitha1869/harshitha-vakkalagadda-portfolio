@@ -8,10 +8,10 @@ const groups = [
   { icon: Code, title: "Languages", items: ["JavaScript", "Python", "Java", "SQL"] },
   { icon: Layout, title: "Frontend", items: ["HTML5", "CSS3", "React.js", "Next.js", "EJS", "Responsive UI"] },
   { icon: Boxes, title: "Backend", items: ["Node.js", "Express.js", "REST APIs", "Authentication", "API Integrations"] },
-  { icon: Database, title: "Databases", items: ["MongoDB", "PostgreSQL", "MySQL", "Prisma", "Redis"] },
-  { icon: Cloud, title: "Cloud & Tools", items: ["AWS", "Git", "GitHub", "GitHub Actions", "Linux", "Postman", "CI/CD"] },
+  { icon: Database, title: "Databases", items: ["MongoDB", "PostgreSQL", "MySQL", "Prisma"] },
+  { icon: Cloud, title: "Cloud & Tools", items: ["AWS", "Git", "GitHub", "GitHub Actions", "Postman", "CI/CD"] },
   { icon: Cpu, title: "Core CS", items: ["DSA", "OOP", "DBMS", "SDLC"] },
-  { icon: Gauge, title: "Optimization", items: ["Performance", "Caching", "SEO Basics", "Debugging"] },
+  { icon: Gauge, title: "Systems", items: ["Distributed Systems", "Scalability","Service-Oriented Architecture","Authentication"] },
   { icon: Sparkles, title: "AI / ML", items: ["Machine Learning", "AI Integrations", "ChatGPT API", "GitHub Copilot"] },
 ];
 

@@ -25,10 +25,8 @@ export function About() {
           className="md:col-span-3 glass-strong rounded-2xl p-7 text-foreground/85 leading-relaxed"
         >
           <p>
-            I'm a Full Stack Developer focused on building scalable web applications and
-            AI-powered tools. My work spans responsive React/Next.js frontends, robust
-            Node.js & Express backends, REST API development, authentication, and
-            third-party API integrations.
+           
+          Software Engineering student with strong foundations in Data Structures, Algorithms, Object-Oriented Programming, System Design, and Scalable Backend Development. Experienced in building distributed systems, REST APIs, microservices, AI-powered applications, and cloud-based solutions. Passionate about solving large-scale engineering problems with focus on performance optimization, reliability, scalability, and system efficiency.
           </p>
           <p className="mt-4">
             I care deeply about performance optimization, clean database design, and

@@ -13,7 +13,7 @@ export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: "Harshitha Vakkalagadda — Full Stack Developer" },
+      { title: "Harshitha Vakkalagadda — Software Engineering Student" },
       {
         name: "description",
         content:

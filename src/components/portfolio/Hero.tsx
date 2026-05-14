@@ -65,7 +65,7 @@ export function Hero() {
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
           </a>
           <a
-            href="/resume.pdf"
+            href="/resume%20(2).pdf"
             download
             className="inline-flex items-center gap-2 rounded-xl glass px-5 py-3 text-sm font-medium hover:bg-white/5 transition-all"
           >
@@ -85,8 +85,8 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.6 }}
           className="mt-8 flex items-center gap-3"
         >
-          <SocialIcon href="https://github.com/" label="GitHub"><Github className="h-4 w-4" /></SocialIcon>
-          <SocialIcon href="https://linkedin.com/" label="LinkedIn"><Linkedin className="h-4 w-4" /></SocialIcon>
+          <SocialIcon href="https://github.com/harshitha1869" label="GitHub"><Github className="h-4 w-4" /></SocialIcon>
+          <SocialIcon href="https://www.linkedin.com/in/vakkalagadda-harshitha-4b0330297" label="LinkedIn"><Linkedin className="h-4 w-4" /></SocialIcon>
         </motion.div>
       </div>
     </section>

@@ -55,7 +55,7 @@ export function Nav() {
             href="#contact"
             className="hidden md:inline-flex items-center rounded-xl bg-gradient-primary px-4 py-2 text-sm font-medium text-primary-foreground glow hover:glow-strong transition-all"
           >
-            Hire me
+            Reach me
           </a>
         </div>
       </div>

@@ -24,7 +24,7 @@ export function Education() {
             Shri Vishnu Engineering College For Women
           </div>
           <div className="text-muted-foreground text-sm mt-1">
-            Bachelor of Technology · Software Engineering
+            Bachelor of Technology · Information Technology
           </div>
           <div className="mt-2 font-mono text-xs text-muted-foreground">2023 — 2027</div>
         </div>
